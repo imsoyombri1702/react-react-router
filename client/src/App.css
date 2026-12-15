@@ -39,6 +39,8 @@ body {
   padding: 30px;
   background: var(--highlight-color);
   margin: 30px 0;
+  display: flex;
+  gap: 30px;
 }
 
 .product {
@@ -47,6 +49,7 @@ body {
   background-color: var(--highlight-color);
   padding: 20px;
   border-radius: 15px;
+  width: 100%;
 }
 
 .product .product-detail {
@@ -61,6 +64,10 @@ body {
 
 .product .product-preview {
   margin-right: 40px;
+}
+
+.product-preview img {
+  object-fit: cover;
 }
 
 .product-text-input {
@@ -110,6 +117,37 @@ body {
   width: 150px;
   height: 50px;
   margin-right: 10px;
+}
+
+.button-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border-radius: 30px;
+  background-color: var(--secondary-color);
+  color: white;
+  font-size: 30px;
+  text-decoration: none;
+  border: 5px solid var(--secondary-color);
+}
+
+.view-button,
+.edit-button {
+  width: 150px;
+  height: 50px;
+  padding: 10px;
+  font-size: 20px;
+}
+
+.error-message {
+  color: #a00000;
+  margin-bottom: 20px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
 }
 
 /* form styles */

@@ -1,5 +1,9 @@
 {
   "type": "module",
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build"
+  },
   "dependencies": {
     "node-fetch": "^3.3.2",
     "pg": "^8.11.3"
